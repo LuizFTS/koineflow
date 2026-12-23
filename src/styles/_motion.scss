@@ -1,0 +1,65 @@
+// KoinéFlow Design System — Motion & Micro-interactions
+
+@keyframes kf-popover-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes kf-surface-exit {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+  to {
+    opacity: 0;
+    transform: translateY(4px) scale(0.98);
+  }
+}
+
+.kf-animate-popover-enter {
+  animation: kf-popover-enter var(--duration-popover) var(--ease-surface-enter) both;
+}
+
+.kf-animate-surface-enter {
+  animation: kf-popover-enter var(--duration-surface-enter) var(--ease-surface-enter) both;
+}
+
+.kf-animate-surface-exit {
+  animation: kf-surface-exit var(--duration-surface-exit) var(--ease-surface-exit) both;
+}
+
+// Clean progress bar primitive
+.kf-progress {
+  width: 100%;
+  height: 10px;
+  background-color: var(--color-surface-container-high);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+
+  &__fill {
+    height: 100%;
+    border-radius: var(--radius-full);
+    background-color: var(--color-success);
+    transition: width 280ms var(--ease-surface-enter);
+  }
+
+  &--primary &__fill {
+    background-color: var(--color-primary);
+  }
+
+  &--secondary &__fill {
+    background-color: var(--color-secondary);
+  }
+
+  &--amber &__fill {
+    background-color: var(--color-amber-accent);
+  }
+}

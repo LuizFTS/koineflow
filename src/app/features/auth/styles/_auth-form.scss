@@ -1,0 +1,140 @@
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gutter-md);
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.auth-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--gutter-sm);
+}
+
+.auth-label {
+  color: var(--color-on-surface);
+}
+
+.auth-link {
+  color: var(--color-primary);
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+.auth-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.auth-input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  border: var(--border-default);
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 22px;
+  outline: none;
+  transition: border-color var(--transition-state), box-shadow var(--transition-state);
+
+  &::placeholder {
+    color: var(--color-outline);
+  }
+
+  &:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px var(--color-primary-soft);
+  }
+
+  &--password {
+    padding-right: 44px;
+  }
+
+  &--invalid {
+    border-color: var(--color-error);
+
+    &:focus {
+      box-shadow: 0 0 0 3px var(--color-error-container);
+    }
+  }
+}
+
+.auth-password-toggle {
+  position: absolute;
+  right: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-on-surface-variant);
+  cursor: pointer;
+  transition: color var(--transition-state), background-color var(--transition-state);
+
+  &:hover {
+    color: var(--color-on-surface);
+    background-color: var(--color-surface-container-low);
+  }
+
+  .material-symbols-outlined {
+    font-size: 19px;
+  }
+}
+
+.auth-error {
+  color: var(--color-error);
+}
+
+.auth-submit {
+  margin-top: 4px;
+}
+
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.auth-divider-line {
+  flex: 1;
+  height: 1px;
+  background-color: var(--color-outline-variant);
+}
+
+.auth-divider-label {
+  text-transform: uppercase;
+}
+
+.auth-google-icon {
+  font-size: 20px;
+  color: var(--color-primary);
+}
+
+.auth-switch-link {
+  margin-left: 4px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  overflow: hidden;
+  white-space: nowrap;
+  vertical-align: middle;
+}

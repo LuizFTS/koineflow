@@ -1,0 +1,141 @@
+// KoinéFlow Design System — Layout Primitives
+
+.kf-app-shell {
+  display: grid;
+  grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+  min-height: 100dvh;
+  background-color: var(--color-background);
+
+  @media (max-width: 900px) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.kf-sidebar {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  width: var(--sidebar-width);
+  padding: var(--gutter-lg) var(--gutter-md);
+  background-color: var(--color-surface-container-lowest);
+  border-right: var(--border-default);
+  display: flex;
+  flex-direction: column;
+  gap: var(--gutter-md);
+  overflow-y: auto;
+
+  @media (max-width: 900px) {
+    position: static;
+    height: auto;
+    width: 100%;
+    border-right: 0;
+    border-bottom: var(--border-default);
+  }
+}
+
+.kf-main {
+  min-width: 0;
+  padding: var(--page-margin);
+
+  @media (max-width: 640px) {
+    padding: var(--gutter-md);
+  }
+}
+
+.kf-reading-container {
+  width: 100%;
+  max-width: var(--reading-max-w-sm);
+  margin-inline: auto;
+
+  &--wide {
+    max-width: var(--reading-max-w-lg);
+  }
+}
+
+.kf-study-header {
+  display: flex;
+  align-items: center;
+  gap: var(--gutter-md);
+  padding: var(--gutter-md) var(--gutter-lg);
+  background-color: var(--color-surface-container-lowest);
+  border-bottom: var(--border-default);
+}
+
+.kf-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gutter-lg);
+
+  & + & {
+    margin-top: var(--section-gap);
+  }
+}
+
+.kf-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gutter-md);
+
+  &--xs {
+    gap: var(--gutter-xs);
+  }
+
+  &--sm {
+    gap: var(--gutter-sm);
+  }
+
+  &--lg {
+    gap: var(--gutter-lg);
+  }
+
+  &--xl {
+    gap: var(--gutter-xl);
+  }
+}
+
+.kf-cluster {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gutter-sm);
+
+  &--xs {
+    gap: var(--gutter-xs);
+  }
+
+  &--md {
+    gap: var(--gutter-md);
+  }
+
+  &--lg {
+    gap: var(--gutter-lg);
+  }
+}
+
+// Reusable viewport-fit shell for distraction-free exercise & review screens.
+// Keeps desktop content inside 100dvh with no page scroll while allowing mobile to scroll naturally.
+.kf-focus-shell {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: var(--color-surface);
+
+  @media (max-width: 900px), (max-height: 620px) {
+    height: auto;
+    min-height: 100dvh;
+    overflow-y: auto;
+  }
+}
+
+.kf-focus-main {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: var(--gutter-md) var(--gutter-lg);
+
+  @media (max-width: 640px) {
+    padding: var(--gutter-md);
+  }
+}

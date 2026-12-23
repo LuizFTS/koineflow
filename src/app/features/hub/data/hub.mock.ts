@@ -1,0 +1,85 @@
+import { HubDashboardData } from '../models/hub.models';
+
+export const DEFAULT_HUB_DATA: HubDashboardData = {
+  heroTitle: 'Roteiro de Hoje (15 min)',
+  dailySteps: [
+    {
+      id: 'step-warmup',
+      order: 1,
+      title: '1. Aquecimento Visual',
+      description: 'Cenas e ações rápidas',
+      durationLabel: '3 min',
+      status: 'completed',
+      route: '/warmup/daily-circling-1',
+    },
+    {
+      id: 'step-reader',
+      order: 2,
+      title: '2. Leitura Guiada: João 1:1–5',
+      description: 'Texto com áudio e pistas',
+      durationLabel: '8 min · Em andamento',
+      status: 'active',
+      route: '/reader/john-1-1-5',
+      ctaLabel: 'Continuar Leitura',
+    },
+    {
+      id: 'step-review',
+      order: 3,
+      title: '3. Fixação em Contexto',
+      description: '12 expressões do seu histórico',
+      durationLabel: '4 min',
+      status: 'upcoming',
+      route: '/review/daily-fsrs-1',
+    },
+  ],
+  readingPreview: {
+    title: 'Prévia da Leitura de Hoje — João 1:1',
+    coveragePercent: 98,
+    translationPt:
+      '“No princípio era o Verbo” — toque nas palavras para ver pistas sem sair do fluxo.',
+    defaultSelectedWordId: 'arche',
+    tokens: [
+      { id: 'en-prep', surface: 'ἐν' },
+      {
+        id: 'arche',
+        surface: 'ἀρχῇ',
+        role: 'noun',
+        lemmaDisplay: 'ἡ ἀρχή (início)',
+        grammarLabel: 'Substantivo · Dativo (lugar/tempo)',
+      },
+      {
+        id: 'en-verb',
+        surface: 'ἦν',
+        role: 'verb',
+        lemmaDisplay: 'εἰμί → ἦν (era / estava)',
+        grammarLabel: 'Verbo · Imperfeito (ação contínua no passado)',
+      },
+      { id: 'ho', surface: 'ὁ' },
+      {
+        id: 'logos',
+        surface: 'λόγος',
+        role: 'noun',
+        lemmaDisplay: 'ὁ λόγος (palavra / Verbo)',
+        grammarLabel: 'Substantivo · Nominativo (sujeito da frase)',
+      },
+    ],
+  },
+  metrics: {
+    streakDays: 14,
+    xpTotal: 340,
+    xpToday: 45,
+    minutesDoneToday: 10,
+    minutesGoalToday: 15,
+    ntReachPercent: 78,
+    knownCoreWords: 310,
+    totalCoreWords: 1000,
+    dueReviewCount: 12,
+    unlockedShortPassages: 14,
+    patternDiscoveryText: 'Você identificou a ideia de posse (Genitivo) 3 vezes hoje!',
+  },
+  recentWords: [
+    { id: 'logos', greek: 'λόγος' },
+    { id: 'arche', greek: 'ἀρχή' },
+    { id: 'en', greek: 'ἦν' },
+  ],
+};

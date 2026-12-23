@@ -1,0 +1,191 @@
+// KoinéFlow Design System — Typography Scale & Polytonic Greek Helpers
+
+.text-display-lg {
+  font-family: var(--font-sans);
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 44px;
+  letter-spacing: -0.5px;
+
+  @media (max-width: 640px) {
+    font-size: 28px;
+    line-height: 36px;
+    letter-spacing: -0.25px;
+  }
+}
+
+.text-display-lg-mobile {
+  font-family: var(--font-sans);
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 36px;
+  letter-spacing: -0.25px;
+}
+
+.text-headline-lg {
+  font-family: var(--font-sans);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 34px;
+  letter-spacing: -0.3px;
+}
+
+.text-headline-md {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+  letter-spacing: -0.2px;
+}
+
+.text-title-lg {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 26px;
+  letter-spacing: -0.1px;
+}
+
+.text-title-md {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  letter-spacing: 0px;
+}
+
+.text-body-lg {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  letter-spacing: 0px;
+}
+
+.text-body-md {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+  letter-spacing: 0px;
+}
+
+.text-body-sm {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0px;
+}
+
+.text-label-lg {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  letter-spacing: 0.1px;
+}
+
+.text-label-md {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.2px;
+}
+
+.text-label-sm {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 14px;
+  letter-spacing: 0.5px;
+}
+
+// Polytonic Greek passages (Noto Serif)
+.text-greek-display {
+  font-family: var(--font-greek);
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 52px;
+  letter-spacing: 0.2px;
+}
+
+.text-greek-lg {
+  font-family: var(--font-greek);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 42px;
+  letter-spacing: 0.1px;
+}
+
+.text-greek-md {
+  font-family: var(--font-greek);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 30px;
+  letter-spacing: 0px;
+}
+
+// Numeric counters and reference tags
+.text-mono-sm {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0px;
+}
+
+// Semantic text tone utilities
+.text-muted {
+  color: var(--color-on-surface-variant);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-secondary {
+  color: var(--color-secondary);
+}
+
+.text-tertiary {
+  color: var(--color-tertiary);
+}
+
+.text-success {
+  color: var(--color-success);
+}
+
+.text-error {
+  color: var(--color-error);
+}
+
+// Pedagogical highlights for interactive Greek tokens
+.greek-noun {
+  color: var(--color-noun);
+  background-color: var(--color-noun-soft);
+  border-radius: var(--radius-sm);
+  padding: 0 4px;
+}
+
+.greek-verb {
+  color: var(--color-verb);
+  background-color: var(--color-verb-soft);
+  border-radius: var(--radius-sm);
+  padding: 0 4px;
+}
+
+.greek-amber {
+  color: var(--color-on-amber-soft);
+  background-color: var(--color-amber-soft);
+  border-radius: var(--radius-sm);
+  padding: 0 4px;
+}
+
+.greek-known {
+  color: var(--color-on-success-soft);
+  background-color: var(--color-success-soft);
+  border-radius: var(--radius-sm);
+  padding: 0 4px;
+}

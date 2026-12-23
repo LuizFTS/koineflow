@@ -1,0 +1,72 @@
+// KoinéFlow Design System — Pill Chips & Badges
+// Covers chip-action, chip-input, and chip-with-icon from STYLES-SPEC.md.
+
+.kf-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  border: 1px solid transparent;
+  background-color: var(--color-surface-container-low);
+  color: var(--color-on-surface-variant);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+  transition:
+    background-color var(--transition-state),
+    border-color var(--transition-state),
+    color var(--transition-state);
+
+  &--action {
+    cursor: pointer;
+
+    &:hover {
+      border-color: var(--color-outline-variant);
+      background-color: var(--color-surface-container);
+    }
+  }
+
+  &--input {
+    border-color: var(--color-outline-variant);
+    background-color: var(--color-surface-container-lowest);
+    color: var(--color-on-surface);
+  }
+
+  &--primary {
+    background-color: var(--color-primary-soft);
+    color: var(--color-on-primary-soft);
+  }
+
+  &--secondary {
+    background-color: var(--color-secondary-soft);
+    color: var(--color-on-secondary-soft);
+  }
+
+  &--amber {
+    background-color: var(--color-amber-soft);
+    color: var(--color-on-amber-soft);
+  }
+
+  &--success {
+    background-color: var(--color-success-soft);
+    color: var(--color-on-success-soft);
+  }
+
+  &--error {
+    background-color: var(--color-error-container);
+    color: var(--color-on-error-container);
+  }
+
+  &--greek {
+    font-family: var(--font-greek);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 22px;
+    letter-spacing: 0;
+  }
+}
