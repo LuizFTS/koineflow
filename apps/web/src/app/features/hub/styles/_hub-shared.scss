@@ -1,0 +1,28 @@
+// Utilities shared by the hub components.
+
+.hub-section-title {
+  margin: 0;
+  color: var(--color-on-surface);
+}
+
+.hub-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.hub-no-margin {
+  margin: 0;
+}
+
+.hub-icon-filled {
+  font-variation-settings: 'FILL' 1;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  overflow: hidden;
+  white-space: nowrap;
+  vertical-align: middle;
+}
