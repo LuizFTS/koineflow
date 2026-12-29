@@ -4,7 +4,9 @@
   "tasks": [
     {
       "type": "npm",
+      "label": "npm: start",
       "script": "start",
+      "path": "apps/web",
       "isBackground": true,
       "problemMatcher": {
         "owner": "typescript",
@@ -22,7 +24,9 @@
     },
     {
       "type": "npm",
+      "label": "npm: test",
       "script": "test",
+      "path": "apps/web",
       "isBackground": true,
       "problemMatcher": {
         "owner": "typescript",
