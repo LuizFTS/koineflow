@@ -1,59 +1,66 @@
-# KoineflowFrontend
+<div align="center">
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.3.
+<img src="apps/web/public/logo.svg" alt="" width="96" height="96">
 
-## Development server
+# KoinéFlow
 
-To start a local development server, run:
+**Leia o Novo Testamento em grego, 15 minutos por dia.**
 
-```bash
-ng serve
-```
+[![CI](https://github.com/LuizFTS/koineflow/actions/workflows/ci.yml/badge.svg)](https://github.com/LuizFTS/koineflow/actions/workflows/ci.yml)
+![Angular 21](https://img.shields.io/badge/Angular-21-DD0031?logo=angular&logoColor=white)
+![Node 24+](https://img.shields.io/badge/Node-24%2B-5FA04E?logo=nodedotjs&logoColor=white)
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+<img src="docs/images/hub.png" alt="Hub de estudos com o roteiro do dia, a prévia de João 1:1 e o progresso no Novo Testamento" width="860">
 
-## Code scaffolding
+</div>
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## O que é
 
-```bash
-ng generate component component-name
-```
+O KoinéFlow ensina a **ler** grego koinê em vez de decifrá-lo palavra por palavra. Cada sessão diária tem três passos:
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+| Passo                      | O que o estudante faz                                                |
+| -------------------------- | -------------------------------------------------------------------- |
+| **1. Aquecimento visual**  | Associa frases curtas em grego a cenas ilustradas                    |
+| **2. Leitura guiada**      | Lê um trecho bíblico e toca nas palavras difíceis para ver uma pista |
+| **3. Fixação em contexto** | Revê essas palavras dentro de frases, com repetição espaçada (FSRS)  |
 
-```bash
-ng generate --help
-```
+> [!NOTE]
+> Projeto em desenvolvimento. As telas funcionam com dados de exemplo; a API, o login real e o áudio ainda serão implementados.
 
-## Building
+## Como rodar
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Requer [Node.js](https://nodejs.org) 24 ou superior.
 
 ```bash
-ng test
+git clone https://github.com/LuizFTS/koineflow.git
+cd koineflow
+npm install
+npm run dev
 ```
 
-## Running end-to-end tests
+Abra <http://localhost:4200>.
 
-For end-to-end (e2e) testing, run:
+## Comandos
 
-```bash
-ng e2e
+| Comando          | O que faz                            |
+| ---------------- | ------------------------------------ |
+| `npm run dev`    | Inicia o ambiente de desenvolvimento |
+| `npm test`       | Roda os testes                       |
+| `npm run build`  | Gera o build de produção             |
+| `npm run format` | Formata o código                     |
+
+## Estrutura
+
+```text
+koineflow/
+├─ apps/
+│  └─ web/     Front-end em Angular
+└─ docs/       Guia pedagógico e roadmap
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+A API em NestJS com PostgreSQL será adicionada em `apps/api`.
 
-## Additional Resources
+## Documentação
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- [Roadmap](docs/ROADMAP.md): arquitetura, fases e decisões técnicas
+- [Guia pedagógico](docs/guide.md): método de ensino e trilha curricular
